@@ -49,6 +49,7 @@ t9 = (3,7,9)
 x,y,z = t9
 print(x+z+y)
 
+#Question 10 | Rest of the questions are in tuples ex2. Did so due to repeating variable names
 t10 = (1,2,3,2,5)
 if t10[::-1] == t10:
     print("True")
